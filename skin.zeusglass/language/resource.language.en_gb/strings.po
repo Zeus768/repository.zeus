@@ -1,0 +1,31 @@
+﻿msgctxt "#31000"
+msgid "HOME"
+msgstr ""
+
+msgctxt "#31001"
+msgid "TV GUIDE"
+msgstr ""
+
+msgctxt "#31002"
+msgid "VOD"
+msgstr ""
+
+msgctxt "#31003"
+msgid "MOVIES"
+msgstr ""
+
+msgctxt "#31004"
+msgid "TV SHOWS"
+msgstr ""
+
+msgctxt "#31005"
+msgid "SPORT"
+msgstr ""
+
+msgctxt "#31006"
+msgid "SEARCH"
+msgstr ""
+
+msgctxt "#31007"
+msgid "SETTINGS"
+msgstr ""
