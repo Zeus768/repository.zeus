@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<addon id="repository.zeus" version="1.0.0" name="Zeus Repo" provider-name="Zeus768">
+    <extension point="xbmc.addon.repository" name="Zeus Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/Zeus768/repository.zeus/master/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Zeus768/repository.zeus/master/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Zeus768/repository.zeus/master/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Zeus Repository</summary>
+        <description>Official repository for Zeus Glass skin. Created by Zeus768.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

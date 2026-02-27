@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<addon id="service.zeusglass.helper" version="1.0.0" name="Zeus Glass Helper" provider-name="Zeus768">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Zeus Glass Helper Service</summary>
+        <description lang="en_GB">Background service for Zeus Glass skin.</description>
+        <platform>all</platform>
+        <license>CC BY-NC-SA 4.0</license>
+        <source>https://github.com/Zeus768/repository.zeus</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
